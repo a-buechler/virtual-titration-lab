@@ -4,6 +4,7 @@ import math
 import matplotlib.pyplot as plt
 from drafter import *
 
+set_website_style("sakura")
 set_website_title("Virtual Titration Lab")
 set_site_information(
     author="Abigail Buechler",
