@@ -11,7 +11,8 @@ set_site_information(
     description="Simulates a virtual titration and generates calculations and a graph.",
     sources="Drafter LLM Conversation.pdf",
     planning=["Buechler - CS1 Final Project 0_ Pick a Problem.pdf",
-              "Buechler CS1 Final Project 1_ Design.pdf"],
+              "Buechler CS1 Final Project 1_ Design.pdf", 
+             "Buechler CS1 Final Project 3_ Feedback.pdf"],
     links=["https://github.com/a-buechler/virtual-titration-lab"]
 )
 
