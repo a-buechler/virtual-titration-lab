@@ -284,7 +284,7 @@ def start_titration(
     return Page(new_state, [
         Header("Titration in Progress"),
         Text("Your flask is currently clear."),
-        Text("Select how much titrant to add each time."),
+        Text("Select how much titrant to add each time, then press 'Add Titrant' to begin."),
 
         SelectBox(
             "increment",
